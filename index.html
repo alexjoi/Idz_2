@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хрестики-нулики</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+<header>
+    <h1>Хрестики-нулики</h1>
+    <p>Класична гра для двох або проти комп'ютера</p>
+    <button id="aboutBtn" class="about-button">Про автора</button>
+</header>
+
+        <section class="game-settings">
+            <h2>Режим гри</h2>
+            <div class="mode-buttons">
+                <button id="twoPlayersBtn" class="active">Два гравці</button>
+                <button id="computerBtn">Проти комп'ютера</button>
+            </div>
+        </section>
+
+        <section class="game-info">
+            <h2 id="status">Хід гравця X</h2>
+            <div class="board" id="board">
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+            </div>
+            <button id="restartBtn" class="restart-button">Нова гра</button>
+        </section>
+
+        <section class="statistics">
+            <h2>Статистика</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <span>Ігор зіграно</span>
+                    <strong id="gamesCount">0</strong>
+                </div>
+                <div class="stat">
+                    <span>Перемоги X</span>
+                    <strong id="xWins">0</strong>
+                </div>
+                <div class="stat">
+                    <span>Перемоги O</span>
+                    <strong id="oWins">0</strong>
+                </div>
+                <div class="stat">
+                    <span>Нічиї</span>
+                    <strong id="draws">0</strong>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="aboutModal">
+    <div class="modal-content">
+        <button class="close-button" id="closeModal">&times;</button>
+        <h2>Про автора</h2>
+        <div class="modal-line"></div>
+        <p><span>Виконавець:</span> Коценко Олексій</p>
+        <p><span>Група:</span> КІУКІу-25-1</p>
+        <p><span>Університет:</span> ХНУРЕ</p>
+        <p><span>Тип роботи:</span> Індивідуальне домашнє завдання</p>
+        <p><span>Проєкт:</span> Гра «Хрестики-нулики»</p>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
