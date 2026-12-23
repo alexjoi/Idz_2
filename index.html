@@ -11,31 +11,31 @@
 <header>
     <h1>Хрестики-нулики</h1>
     <p>Класична гра для двох або проти комп'ютера</p>
-    <button id="aboutBtn" class="about-button">Про автора</button>
+    <button id="aboutBtn" class="about-button" type="button">Про автора</button>
 </header>
 
         <section class="game-settings">
             <h2>Режим гри</h2>
             <div class="mode-buttons">
-                <button id="twoPlayersBtn" class="active">Два гравці</button>
-                <button id="computerBtn">Проти комп'ютера</button>
+                <button id="twoPlayersBtn" class="active" type="button">Два гравці</button>
+                <button id="computerBtn" type="button">Проти комп'ютера</button>
             </div>
         </section>
 
         <section class="game-info">
             <h2 id="status">Хід гравця X</h2>
             <div class="board" id="board">
-                <button class="cell" data-index="0"></button>
-                <button class="cell" data-index="1"></button>
-                <button class="cell" data-index="2"></button>
-                <button class="cell" data-index="3"></button>
-                <button class="cell" data-index="4"></button>
-                <button class="cell" data-index="5"></button>
-                <button class="cell" data-index="6"></button>
-                <button class="cell" data-index="7"></button>
-                <button class="cell" data-index="8"></button>
+                <button class="cell" data-index="0" type="button" aria-label="Клітинка 1"></button>
+                <button class="cell" data-index="1" type="button" aria-label="Клітинка 2"></button>
+                <button class="cell" data-index="2" type="button" aria-label="Клітинка 3"></button>
+                <button class="cell" data-index="3" type="button" aria-label="Клітинка 4"></button>
+                <button class="cell" data-index="4" type="button" aria-label="Клітинка 5"></button>
+                <button class="cell" data-index="5" type="button" aria-label="Клітинка 6"></button>
+                <button class="cell" data-index="6" type="button" aria-label="Клітинка 7"></button>
+                <button class="cell" data-index="7" type="button" aria-label="Клітинка 8"></button>
+                <button class="cell" data-index="8" type="button" aria-label="Клітинка 9"></button>
             </div>
-            <button id="restartBtn" class="restart-button">Нова гра</button>
+            <button id="restartBtn" class="restart-button" type="button">Нова гра</button>
         </section>
 
         <section class="statistics">
@@ -63,7 +63,7 @@
 
     <div class="modal" id="aboutModal">
     <div class="modal-content">
-        <button class="close-button" id="closeModal">&times;</button>
+        <button class="close-button" id="closeModal" type="button">&times;</button>
         <h2>Про автора</h2>
         <div class="modal-line"></div>
         <p><span>Виконавець:</span> Коценко Олексій</p>
